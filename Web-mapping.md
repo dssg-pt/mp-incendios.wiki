@@ -6,6 +6,8 @@ https://leafletjs.com/examples/geojson/
 
 Use OpenLayers and if you can't install GeoServer to host your map layers you can store the data in GeoJSON or local KML files if you'd like.
 
+https://openlayers.org/en/latest/examples/geojson.html
+
 # ArcGIS Online 
 
 A map you create in ArcGIS Online is an interactive map that displays geographic information to tell stories and answer questions. These maps are available to a wide audience and include multiscale basemaps, operational layers targeted to a specific audience, and information pop-ups that allow users to drill into specific features they are interested in. They also support visualization, editing, analysis, and time. They are the basis of web apps and can be viewed on a wide variety of clients, including mobile devices, desktop applications, and web browsers.
