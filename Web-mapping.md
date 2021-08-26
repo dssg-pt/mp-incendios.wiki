@@ -4,10 +4,6 @@ If data is small enough, you can avoid running a spatial server by converting it
 
 https://leafletjs.com/examples/geojson/
 
-Web service that receives a zipped shapefile (POST request) and returns json that can be used to generate graphics. I'm not sure if it's licensed for free use in production but it might be helpful in experimenting with client side code and graphics rendering.
-
-https://www.arcgis.com/sharing/rest/content/features/generate?filetype=shapefile&publishParameters={"name":"testline","targetSR":{"latestWkid":3857,"wkid":102100},"maxRecordCount":1000,"enforceInputFileSizeLimit":true,"enforceOutputJsonSizeLimit":true}&f=json
-
 Use OpenLayers and if you can't install GeoServer to host your map layers you can store the data in GeoJSON or local KML files if you'd like.
 
 # ArcGIS Online 
