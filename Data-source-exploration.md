@@ -1,4 +1,4 @@
-**## Data Sources**
+## **Data **
 ### 1980-2015
 - Instituto da Conservação da Natureza e das Florestas (ICNF) database
 - Years already merged (thanks to a colleague) and ready to be analysed
@@ -11,7 +11,7 @@
 
 ### 2016-2019
 - Protecão Civil
-- Data to be merged, filtered by event.
+- Data to be merged, filtered by event (natureza field).
 - Fields: 'Numero', 'DataOcorrencia', 'DataFechoOperacional', 'Natureza',
        'EstadoOcorrencia', 'Distrito', 'Concelho', 'Freguesia', 'Localidade',
        'Latitude', 'Longitude', 'NumeroMeiosTerrestresEnvolvidos',
@@ -23,4 +23,8 @@
    - Number of fires since 2010 until 2020, area burnt per year, dimension, distrito, concelho, freguesia, causa, 
 
 2021
-- Preliminary reports from INCF with info of the main fires 
+- Preliminary reports from INCF with info of the main fires
+
+## **Challenges **
+- Define location granularity level: Distrito, concelho, freguesia, localidade, latitude, longitude
+- Ensure that data is on the same format (i.e. dates)
