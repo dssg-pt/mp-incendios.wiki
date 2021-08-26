@@ -1,6 +1,6 @@
 ### 1980-2015
 - Instituto da Conservação da Natureza e das Florestas (ICNF) database
-- Years already merged and ready to be analysed
+- Years already merged (thanks to a colleague) and ready to be analysed
 - Fields: 'Ano', 'Codigo', 'Tipo', 'Distrito', 'Concelho',
        'Freguesia', 'Local', 'INE', 'x', 'y', 'DataAlerta', 'HoraAlerta',
        'DataExtincao', 'HoraExtincao', 'Data1Interv', 'Hora1Interv', 'NUT',
@@ -10,4 +10,12 @@
 
 ### 2016-2019
 - Protecão Civil
-- Data to be merged
+- Data to be merged, filtered by event.
+
+### 2020
+- Connect to Protecão Civil via API (there are instructions)
+- Preliminary reports from INCF with info of the main fires (January - October 2020):
+   - Number of fires since 2010 until 2020, area burnt per year, dimension, distrito, concelho, freguesia, causa, 
+
+2021
+- Preliminary reports from INCF with info of the main fires 
