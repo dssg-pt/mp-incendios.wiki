@@ -9,6 +9,11 @@
        'Reacendimento', 'Queimada', 'FalsoAlarme', 'Fogacho', 'Incendio',
        'Agricola', 'Causa', 'TipoCausa'
 
+Datasets created:
+- 1980-200
+- 2001-2015
+- Merged
+
 ### 2016-2019
 - Protecão Civil
 - Data to be merged, filtered by event (natureza field).
