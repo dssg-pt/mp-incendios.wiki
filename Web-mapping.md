@@ -34,3 +34,10 @@ Qgis2web will take most of your data in the project and convert it to geojson fi
 https://github.com/tomchadwin/qgis2web
 
 https://www.gislounge.com/a-web-mapping-tutorial-for-beginners/
+
+# Kepler.gl
+
+kepler.gl is a data-agnostic, high-performance web-based application for visual exploration of large-scale geolocation data sets. 
+Once you’ve created a map in Kepler.gl, you can create a public link to share it.
+
+https://kepler.gl/
